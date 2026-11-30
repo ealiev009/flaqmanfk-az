@@ -63,11 +63,11 @@ export function Header() {
       <div className="mx-auto flex h-[4.5rem] max-w-6xl items-center gap-3 px-4 md:h-20 md:px-6">
         <a href="#top" className="flex min-w-0 items-center gap-3" onClick={closeAndGo}>
           <Photo
-            src="/images/logo.png"
+            src="/logo.png"
             alt={t.logoAlt}
             initials="FF"
             compact
-            className="h-11 w-11 shrink-0 rounded-full object-cover ring-1 ring-black/15"
+            className="h-12 w-12 shrink-0 object-contain"
           />
           <span className="min-w-0 leading-none">
             <span className="block font-display text-[0.95rem] tracking-[0.14em] text-ink md:text-base">

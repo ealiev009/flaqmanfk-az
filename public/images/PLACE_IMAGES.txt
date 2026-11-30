@@ -1,6 +1,6 @@
-Put the club images in this folder:
+The club emblem lives at public/logo.png (header, footer and favicon).
 
-logo.png   — header and footer logo
+Coach photos in this folder:
 emil.jpg   — Emil Əliyev
 islam.jpg  — İslam Kərimov
 huseyn.jpg — Hüseyn Yusublu

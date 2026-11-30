@@ -9,7 +9,7 @@ export const jsonLd = {
   sport: "Soccer",
   email: EMAIL,
   telephone: PHONE_TEL,
-  image: `${SITE_URL}/images/logo.png`,
+  image: `${SITE_URL}/logo.png`,
   address: {
     "@type": "PostalAddress",
     streetAddress: "Özbəkistan küçəsi 1",

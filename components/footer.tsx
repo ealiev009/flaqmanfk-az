@@ -14,11 +14,11 @@ export function Footer() {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
           <a href="#top" className="flex items-center gap-3">
             <Photo
-              src="/images/logo.png"
+              src="/logo.png"
               alt={t.logoAlt}
               initials="FF"
               compact
-              className="h-12 w-12 rounded-full object-cover ring-1 ring-black/15"
+              className="h-12 w-12 shrink-0 object-contain"
             />
             <span>
               <span className="block font-display tracking-[0.14em] text-ink">FLAQMAN FUTBOL KLUBU</span>
