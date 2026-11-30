@@ -22,7 +22,7 @@ export const jsonLd = {
     {
       "@type": "Person",
       name: "Emil Əliyev",
-      jobTitle: "Klub Rəhbəri / Təsisçi və Prezident",
+      jobTitle: "Klub Rəhbəri",
     },
     {
       "@type": "Person",

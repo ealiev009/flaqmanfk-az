@@ -117,9 +117,9 @@ export const staff = [
     initials: "EƏ",
     name: "Emil Əliyev",
     role: {
-      az: "Klub Rəhbəri / Təsisçi və Prezident",
-      ru: "Руководитель клуба / Основатель и президент",
-      en: "Club Leader / Founder and President",
+      az: "Klub Rəhbəri",
+      ru: "Руководитель клуба",
+      en: "Club Leader",
     },
     bio: {
       az: "Klubun inkişaf strategiyasına, beynəlxalq əməkdaşlığa və peşəkar futbolçuların hazırlığı layihələrinə rəhbərlik edir.",
@@ -127,9 +127,9 @@ export const staff = [
       en: "Leads the club’s development strategy, international cooperation and programmes that prepare professional footballers.",
     },
     alt: {
-      az: "Emil Əliyev — Flaqman Futbol Klubunun rəhbəri, təsisçisi və prezidenti",
-      ru: "Эмиль Алиев — руководитель, основатель и президент Flaqman Futbol Klubu",
-      en: "Emil Aliyev, club leader, founder and president of Flaqman Futbol Klubu",
+      az: "Emil Əliyev — Flaqman Futbol Klubunun rəhbəri",
+      ru: "Эмиль Алиев — руководитель Flaqman Futbol Klubu",
+      en: "Emil Aliyev, club leader of Flaqman Futbol Klubu",
     },
   },
   {
