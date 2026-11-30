@@ -42,6 +42,13 @@ export type Dictionary = {
     title: string;
     lead: string;
     instagram: string;
+    summary: {
+      league: string;
+      season: string;
+      games: string;
+      wins: string;
+      goals: string;
+    };
     upcomingTitle: string;
     upcomingText: string;
   };
@@ -169,6 +176,13 @@ export const dictionary = bundle(
       title: "AFFA Turnirləri və Nəticələrimiz",
       lead: "Rəsmi liqa oyunları. Yeni hesablar elan olunduqca bu bölməyə əlavə olunur.",
       instagram: "Instagram-da izləyin",
+      summary: {
+        league: "AFFA U-11 Liqası",
+        season: "2026/27",
+        games: "oyun",
+        wins: "qələbə",
+        goals: "vurulan/buraxılan",
+      },
       upcomingTitle: "Növbəti nəticə",
       upcomingText: "Yeni rəsmi oyunlar bu siyahıya əlavə olunur.",
     },
@@ -295,6 +309,13 @@ export const dictionary = bundle(
       title: "Турниры AFFA и наши результаты",
       lead: "Официальные матчи лиги. Новые счета появляются в этом блоке по мере публикации.",
       instagram: "Мы в Instagram",
+      summary: {
+        league: "Лига AFFA U-11",
+        season: "2026/27",
+        games: "игр",
+        wins: "побед",
+        goals: "забито/пропущено",
+      },
       upcomingTitle: "Следующий результат",
       upcomingText: "Новые официальные матчи добавляются в этот список.",
     },
@@ -421,6 +442,13 @@ export const dictionary = bundle(
       title: "AFFA tournaments and our results",
       lead: "Official league matches. New scores are added to this section as they are published.",
       instagram: "Follow on Instagram",
+      summary: {
+        league: "AFFA U-11 League",
+        season: "2026/27",
+        games: "matches",
+        wins: "wins",
+        goals: "goals for/against",
+      },
       upcomingTitle: "Next result",
       upcomingText: "New official matches are added to this list.",
     },

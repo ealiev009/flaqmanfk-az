@@ -6,6 +6,11 @@ import { INSTAGRAM_URL, matches } from "@/lib/site";
 
 export function Matches() {
   const { t, lang } = useSite();
+  const played = matches.length;
+  const wins = matches.filter((match) => match.result.en === "Win").length;
+  const goalsFor = matches.reduce((sum, match) => sum + Number(match.score.split(":")[0]), 0);
+  const goalsAgainst = matches.reduce((sum, match) => sum + Number(match.score.split(":")[1]), 0);
+  const difference = goalsFor - goalsAgainst;
 
   return (
     <section id="tournaments" className="scroll-mt-28 py-20 md:py-28">
@@ -27,7 +32,26 @@ export function Matches() {
           </a>
         </div>
 
-        <div className="mt-10 grid gap-4 lg:grid-cols-2">
+        <div className="mt-10 rounded-3xl border border-black/8 bg-white px-6 py-6 md:px-8">
+          <p className="text-xs font-bold tracking-[0.22em] text-gold uppercase">
+            {t.matches.summary.league}
+            <span className="text-ink/40"> · {t.matches.summary.season}</span>
+          </p>
+          <p className="mt-3 font-display text-2xl text-ink md:text-3xl">
+            {played} {t.matches.summary.games}
+            <span className="px-2 text-ink/25">·</span>
+            {wins} {t.matches.summary.wins}
+          </p>
+          <p className="mt-2 text-sm text-ink/65">
+            {t.matches.summary.goals}{" "}
+            <span className="font-display text-3xl text-gold">
+              {goalsFor} : {goalsAgainst}
+            </span>{" "}
+            <span className="font-semibold text-ink">(+{difference})</span>
+          </p>
+        </div>
+
+        <div className="mt-4 grid gap-4 lg:grid-cols-2">
           {matches.map((match) => {
             const [homeScore, awayScore] = match.score.split(":");
             return (
@@ -46,9 +70,11 @@ export function Matches() {
                   <span className="px-2 text-ink/25">:</span>
                   {awayScore}
                 </p>
-                <div className="mt-6 grid gap-3 sm:grid-cols-2 sm:items-end">
+                <div className="mt-6 flex flex-wrap items-end justify-between gap-x-4 gap-y-1">
                   <p className="font-display text-3xl leading-none text-ink">{match.home}</p>
-                  <p className="font-display text-3xl leading-none text-ink sm:text-right">{match.away}</p>
+                  <p className="font-display text-3xl leading-tight text-ink sm:text-right">
+                    {match.away.replace(/-/g, "\u2011")}
+                  </p>
                 </div>
                 <p className="mt-8 max-w-lg text-sm leading-relaxed text-ink/65">{match.note[lang]}</p>
               </article>

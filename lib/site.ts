@@ -20,31 +20,93 @@ export type AgeId = (typeof ageGroups)[number]["id"];
 
 export type Lang = "az" | "ru" | "en";
 
+const league = {
+  az: "AFFA U-11 Liqası",
+  ru: "Лига AFFA U-11",
+  en: "AFFA U-11 League",
+} as const;
+
+const win = {
+  az: "Qələbə",
+  ru: "Победа",
+  en: "Win",
+} as const;
+
+function matchNote(away: string, score: string) {
+  return {
+    az: `Flaqman FK rəsmi liqa oyununda ${away} üzərində ${score} hesabı ilə qalib gəlib.`,
+    ru: `Flaqman FK одержал победу над ${away} со счётом ${score} в официальном матче лиги.`,
+    en: `Flaqman FK beat ${away} ${score} in an official league match.`,
+  } as const;
+}
+
 /**
- * Official results. Add a new match at the top of this list —
- * the tournaments section renders every item automatically.
+ * Official results, first game of the season through the latest.
+ * Append a new match at the end of this list.
  */
 export const matches = [
+  {
+    id: "affa-u11-enjoy-united",
+    home: "Flaqman FK",
+    away: "Enjoy United U-11",
+    score: "20:0",
+    competition: league,
+    result: win,
+    note: matchNote("Enjoy United U-11", "20:0"),
+  },
+  {
+    id: "affa-u11-liman",
+    home: "Flaqman FK",
+    away: "Liman UFK U-11",
+    score: "23:1",
+    competition: league,
+    result: win,
+    note: matchNote("Liman UFK U-11", "23:1"),
+  },
+  {
+    id: "affa-u11-xan-lenkeran",
+    home: "Flaqman FK",
+    away: "Xan Lənkəran U-11",
+    score: "14:0",
+    competition: league,
+    result: win,
+    note: matchNote("Xan Lənkəran U-11", "14:0"),
+  },
+  {
+    id: "affa-u11-legend",
+    home: "Flaqman FK",
+    away: "Legend FC",
+    score: "27:0",
+    competition: league,
+    result: win,
+    note: matchNote("Legend FC", "27:0"),
+  },
   {
     id: "affa-u11-baki-kendleri",
     home: "Flaqman FK",
     away: "Bakı Kəndləri",
     score: "15:2",
-    competition: {
-      az: "AFFA U-11 Liqası",
-      ru: "Лига AFFA U-11",
-      en: "AFFA U-11 League",
-    },
-    result: {
-      az: "Qələbə",
-      ru: "Победа",
-      en: "Win",
-    },
-    note: {
-      az: "Flaqman FK rəsmi liqa oyununda Bakı Kəndləri üzərində 15:2 hesabı ilə qalib gəlib.",
-      ru: "Flaqman FK одержал победу над Bakı Kəndləri со счётом 15:2 в официальном матче лиги.",
-      en: "Flaqman FK beat Bakı Kəndləri 15:2 in an official league match.",
-    },
+    competition: league,
+    result: win,
+    note: matchNote("Bakı Kəndləri", "15:2"),
+  },
+  {
+    id: "affa-u11-modern",
+    home: "Flaqman FK",
+    away: "Modern Football Academy",
+    score: "8:1",
+    competition: league,
+    result: win,
+    note: matchNote("Modern Football Academy", "8:1"),
+  },
+  {
+    id: "affa-u11-ayel",
+    home: "Flaqman FK",
+    away: "AYEL",
+    score: "13:1",
+    competition: league,
+    result: win,
+    note: matchNote("AYEL", "13:1"),
   },
 ] as const;
 
