@@ -5,7 +5,10 @@
   --font-display: var(--font-unbounded), "Arial Narrow", sans-serif;
   --color-navy: #ededed;
   --color-ink: #080808;
-  --color-gold: #fcaf17;
+  --color-gold: #ff5a1f;
+  --color-carrot: #ff5a1f;
+  --color-carrot-hover: #e04810;
+  --color-carrot-soft: #fff3ed;
   --color-azure: #080808;
 }
 
@@ -20,8 +23,8 @@ body {
 }
 
 ::selection {
-  background: #fcaf17;
-  color: #080808;
+  background: #ff5a1f;
+  color: #ffffff;
 }
 
 :focus-visible {

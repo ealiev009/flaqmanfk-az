@@ -23,11 +23,11 @@ export function AgeGroups() {
               <article
                 key={group.id}
                 className={`flex flex-col rounded-3xl border p-6 ${
-                  featured ? "border-transparent bg-gold" : "border-black/8 bg-[#f7f7f7]"
+                  featured ? "border-gold/30 bg-carrot-soft" : "border-black/8 bg-[#f7f7f7]"
                 }`}
               >
                 <div className="flex items-start justify-between gap-4">
-                  <p className="font-display text-5xl leading-none text-ink">{group.code}</p>
+                  <p className={`font-display text-5xl leading-none ${featured ? "text-gold" : "text-ink"}`}>{group.code}</p>
                   <p className="rounded-full border border-black/15 px-3 py-1 text-sm text-ink">{copy.range}</p>
                 </div>
                 <p className="mt-6 text-xs tracking-[0.2em] text-ink/45 uppercase">{t.groups.focus}</p>
@@ -35,7 +35,7 @@ export function AgeGroups() {
                 <button
                   type="button"
                   onClick={() => enroll(group.id as AgeId)}
-                  className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-ink px-4 py-3 font-semibold text-white transition hover:bg-gold hover:text-ink sm:w-auto"
+                  className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-gold px-4 py-3 font-semibold text-white transition hover:bg-carrot-hover sm:w-auto"
                 >
                   {t.groups.enroll}
                 </button>

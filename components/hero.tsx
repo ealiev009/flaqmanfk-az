@@ -27,14 +27,14 @@ export function Hero() {
               href={whatsappUrl(t.hero.waMessage)}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-3.5 font-semibold text-ink transition hover:bg-[#e39c08]"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-3.5 font-semibold text-white transition hover:bg-carrot-hover"
             >
               <IconWhatsApp className="h-5 w-5" />
               {t.hero.whatsapp}
             </a>
             <a
               href="#groups"
-              className="inline-flex items-center justify-center rounded-full border border-black/15 bg-white px-6 py-3.5 font-semibold text-ink transition hover:bg-gold"
+              className="inline-flex items-center justify-center rounded-full border border-black/15 bg-white px-6 py-3.5 font-semibold text-ink transition hover:border-gold hover:bg-carrot-soft"
             >
               {t.hero.program}
             </a>

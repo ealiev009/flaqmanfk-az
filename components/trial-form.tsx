@@ -73,7 +73,7 @@ export function TrialForm() {
                 value={age}
                 onChange={(event) => setAge(event.target.value as AgeId | "")}
                 className={`rounded-2xl border bg-[#f6f6f6] px-4 py-3 text-base text-ink ${
-                  highlightAge ? "border-ink ring-2 ring-gold" : "border-black/10"
+                  highlightAge ? "border-gold bg-carrot-soft ring-2 ring-gold" : "border-black/10"
                 }`}
                 aria-invalid={Boolean(errors.age)}
                 aria-describedby={errors.age ? "error-age" : undefined}
@@ -116,7 +116,7 @@ export function TrialForm() {
 
           <button
             type="submit"
-            className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold px-6 py-3.5 font-semibold text-ink transition hover:bg-[#e39c08]"
+            className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold px-6 py-3.5 font-semibold text-white transition hover:bg-carrot-hover"
           >
             <IconWhatsApp className="h-5 w-5" />
             {t.form.submit}

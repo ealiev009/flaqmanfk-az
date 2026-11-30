@@ -60,7 +60,7 @@ export function Contacts() {
               href={googleDirectionsUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center rounded-full bg-gold px-5 py-3 text-sm font-semibold text-ink hover:bg-[#e39c08]"
+              className="inline-flex items-center justify-center rounded-full bg-gold px-5 py-3 text-sm font-semibold text-white hover:bg-carrot-hover"
             >
               {t.contacts.google}
             </a>

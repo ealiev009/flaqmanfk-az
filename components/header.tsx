@@ -102,7 +102,7 @@ export function Header() {
                 onClick={() => setLang(code)}
                 aria-pressed={lang === code}
                 className={`rounded-full px-2.5 py-1 text-[0.68rem] font-semibold tracking-[0.14em] ${
-                  lang === code ? "bg-gold text-ink" : "text-ink/60 hover:text-ink"
+                  lang === code ? "bg-gold font-bold text-white" : "text-ink/60 hover:text-ink"
                 }`}
               >
                 {code.toUpperCase()}
@@ -111,7 +111,7 @@ export function Header() {
           </div>
           <a
             href="#trial"
-            className="hidden rounded-full bg-gold px-4 py-2.5 text-sm font-semibold text-ink transition hover:bg-[#e39c08] sm:inline-flex"
+            className="hidden rounded-full bg-gold px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-carrot-hover sm:inline-flex"
           >
             <span className="sm:hidden">{t.headerCtaShort}</span>
             <span className="hidden sm:inline lg:hidden">{t.headerCtaShort}</span>
@@ -146,7 +146,7 @@ export function Header() {
           <a
             href="#trial"
             onClick={closeAndGo}
-            className="mt-4 flex items-center justify-center rounded-full bg-gold px-4 py-3 font-semibold text-ink"
+            className="mt-4 flex items-center justify-center rounded-full bg-gold px-4 py-3 font-semibold text-white hover:bg-carrot-hover"
           >
             {t.headerCta}
           </a>
