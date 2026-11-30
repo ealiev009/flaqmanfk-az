@@ -31,7 +31,7 @@ export const jsonLd = {
     },
     {
       "@type": "Person",
-      name: "Rəsul Babazadə",
+      name: "Hüseyn Yusublu",
       jobTitle: "Baş məşqçi",
     },
   ],

@@ -5,10 +5,10 @@
   --font-display: var(--font-unbounded), "Arial Narrow", sans-serif;
   --color-navy: #ededed;
   --color-ink: #080808;
-  --color-gold: #ff5a1f;
-  --color-carrot: #ff5a1f;
-  --color-carrot-hover: #e04810;
-  --color-carrot-soft: #fff3ed;
+  --color-gold: #7c3aed;
+  --color-carrot: #7c3aed;
+  --color-carrot-hover: #5b21b6;
+  --color-carrot-soft: #f4f0fb;
   --color-azure: #080808;
 }
 
@@ -23,7 +23,7 @@ body {
 }
 
 ::selection {
-  background: #ff5a1f;
+  background: #7c3aed;
   color: #ffffff;
 }
 

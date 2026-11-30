@@ -3,6 +3,6 @@ Put the club images in this folder:
 logo.png   — header and footer logo
 emil.jpg   — Emil Əliyev
 islam.jpg  — İslam Kərimov
-rasul.jpg  — Rəsul Babazadə
+huseyn.jpg — Hüseyn Yusublu
 
 Until a file is added, the site shows a styled placeholder.
