@@ -1,18 +1,20 @@
 "use client";
 
-import { useLayoutEffect, useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState, type CSSProperties } from "react";
 
 export function Photo({
   src,
   alt,
   initials,
   className,
+  style,
   compact = false,
 }: {
   src: string;
   alt: string;
   initials: string;
   className?: string;
+  style?: CSSProperties;
   compact?: boolean;
 }) {
   const [failed, setFailed] = useState(false);
@@ -43,6 +45,7 @@ export function Photo({
       src={src}
       alt={alt}
       className={className}
+      style={style}
       onError={() => setFailed(true)}
     />
   );

@@ -17,15 +17,20 @@ export function Leadership() {
         <div className="mt-10 grid gap-5 md:grid-cols-3">
           {staff.map((person) => (
             <article key={person.id} className="flex h-full flex-col overflow-hidden rounded-3xl border border-black/8 bg-[#f7f7f7]">
-              <div className="aspect-[4/5] overflow-hidden">
+              <div className="relative aspect-[4/5] overflow-hidden">
                 <Photo
                   src={person.image}
                   alt={person.alt[lang]}
                   initials={person.initials}
                   className={
                     person.id === "huseyn"
-                      ? "h-full w-full origin-[50%_42%] scale-125 object-cover object-[50%_38%]"
+                      ? "absolute inset-0 h-full w-full object-cover"
                       : "h-full w-full object-cover object-[50%_22%]"
+                  }
+                  style={
+                    person.id === "huseyn"
+                      ? { transform: "scale(1.45) translateY(12%)", transformOrigin: "50% 35%" }
+                      : undefined
                   }
                 />
               </div>
