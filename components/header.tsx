@@ -79,7 +79,7 @@ export function Header() {
           </span>
         </a>
 
-        <nav className="ml-6 hidden items-center gap-6 lg:flex" aria-label="FLAQMAN">
+        <nav className="ml-5 hidden items-center gap-4 lg:flex" aria-label="FLAQMAN">
           {t.nav.map((item) => (
             <a
               key={item.href}

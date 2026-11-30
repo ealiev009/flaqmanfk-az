@@ -28,6 +28,16 @@ export type Dictionary = {
     body: string;
     cards: { title: string; text: string }[];
   };
+  gallery: {
+    eyebrow: string;
+    title: string;
+    lead: string;
+    teamAlt: string;
+    actionAlt: string;
+    huddleAlt: string;
+    playerAlt: string;
+    more: string;
+  };
   groups: {
     eyebrow: string;
     title: string;
@@ -101,6 +111,7 @@ export const dictionary = bundle(
     metaTitle: "Flaqman Futbol Klubu | Uşaq Futbol Akademiyası Bakı",
     nav: [
       { href: "#about", label: "Haqqımızda" },
+      { href: "#team", label: "Komanda" },
       { href: "#groups", label: "Yaş qrupları" },
       { href: "#tournaments", label: "AFFA turnirləri" },
       { href: "#leadership", label: "Rəhbərlik" },
@@ -144,6 +155,16 @@ export const dictionary = bundle(
         { title: "Yaşlar", text: "U-7, U-9, U-11 və U-13 qrupları" },
         { title: "Sınaq məşqi", text: "WhatsApp ilə bir neçə dəqiqəyə yazılın" },
       ],
+    },
+    gallery: {
+      eyebrow: "Komanda",
+      title: "Meydanda Flaqman",
+      lead: "Ümumi komanda kadri və hər oyunçunun ayrıca anları.",
+      teamAlt: "Flaqman FK uşaq komandasının ümumi şəkli",
+      actionAlt: "Flaqman FK məşqində oyun anı",
+      huddleAlt: "Flaqman FK oyunçuları meydanda dairədə",
+      playerAlt: "Flaqman FK-nın gənc futbolçusu",
+      more: "Bütün şəkillərə bax",
     },
     groups: {
       eyebrow: "Proqram",
@@ -234,6 +255,7 @@ export const dictionary = bundle(
     metaTitle: "Flaqman Futbol Klubu | Детская футбольная академия Баку",
     nav: [
       { href: "#about", label: "О клубе" },
+      { href: "#team", label: "Команда" },
       { href: "#groups", label: "Возрастные группы" },
       { href: "#tournaments", label: "Турниры AFFA" },
       { href: "#leadership", label: "Руководство" },
@@ -277,6 +299,16 @@ export const dictionary = bundle(
         { title: "Возраст", text: "Группы U-7, U-9, U-11 и U-13" },
         { title: "Пробная тренировка", text: "Запись в WhatsApp за пару минут" },
       ],
+    },
+    gallery: {
+      eyebrow: "Команда",
+      title: "Flaqman на поле",
+      lead: "Общий кадр команды и отдельные моменты каждого игрока.",
+      teamAlt: "Общее фото детской команды Flaqman FK",
+      actionAlt: "Игровой момент на тренировке Flaqman FK",
+      huddleAlt: "Игроки Flaqman FK в круге на поле",
+      playerAlt: "Юный футболист Flaqman FK",
+      more: "Смотреть все фото",
     },
     groups: {
       eyebrow: "Программа",
@@ -367,6 +399,7 @@ export const dictionary = bundle(
     metaTitle: "Flaqman Futbol Klubu | Youth Football Academy Baku",
     nav: [
       { href: "#about", label: "About" },
+      { href: "#team", label: "Team" },
       { href: "#groups", label: "Age groups" },
       { href: "#tournaments", label: "AFFA tournaments" },
       { href: "#leadership", label: "Leadership" },
@@ -410,6 +443,16 @@ export const dictionary = bundle(
         { title: "Ages", text: "U-7, U-9, U-11 and U-13 groups" },
         { title: "Free trial", text: "Book on WhatsApp in a couple of minutes" },
       ],
+    },
+    gallery: {
+      eyebrow: "Team",
+      title: "Flaqman on the pitch",
+      lead: "The full squad, plus a frame of every player.",
+      teamAlt: "Flaqman FK youth team photo",
+      actionAlt: "A moment of play at Flaqman FK",
+      huddleAlt: "Flaqman FK players in a huddle",
+      playerAlt: "A young Flaqman FK player",
+      more: "Show all photos",
     },
     groups: {
       eyebrow: "Programme",

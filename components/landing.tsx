@@ -4,6 +4,7 @@ import { About } from "@/components/about";
 import { AgeGroups } from "@/components/age-groups";
 import { Contacts } from "@/components/contacts";
 import { Footer } from "@/components/footer";
+import { Gallery } from "@/components/gallery";
 import { Header } from "@/components/header";
 import { Hero } from "@/components/hero";
 import { Leadership } from "@/components/leadership";
@@ -17,6 +18,7 @@ export function Landing() {
       <main>
         <Hero />
         <About />
+        <Gallery />
         <AgeGroups />
         <Matches />
         <Leadership />

@@ -52,7 +52,15 @@ export function Hero() {
         </aside>
       </div>
 
-      <div className="relative mx-auto grid max-w-6xl gap-3 px-4 pb-8 md:grid-cols-3 md:px-6">
+      <div className="mx-auto max-w-6xl px-4 md:px-6">
+        <img
+          src="/images/gallery/team.jpg"
+          alt={t.gallery.teamAlt}
+          className="aspect-[3/2] w-full rounded-3xl object-cover object-center"
+        />
+      </div>
+
+      <div className="relative mx-auto mt-8 grid max-w-6xl gap-3 px-4 pb-8 md:grid-cols-3 md:px-6">
         {t.pillars.map((pillar, index) => (
           <article key={pillar.title} className="rounded-2xl border border-black/8 bg-white p-5">
             <p className="font-display text-sm tracking-[0.18em] text-ink/35" aria-hidden="true">
